@@ -18,6 +18,7 @@ A [Dockerfile](https://docs.docker.com/reference/builder/) exists for this proje
 **Please see our section on [Using the Docker Container](Using-the-Docker-Container) to get started.**
 
 ### Manually Setting Up EclairJS Node
+<a name="manual_setup"> </a>
 **Please see the [Build and Package](Build-and-Package) section if you choose to go the manual route.**
 
 ### Running the EclairJS Node example(s)
