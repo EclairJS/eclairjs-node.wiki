@@ -4,11 +4,11 @@ The **EclairJS** project seeks to better improve the experience developers and u
 
 ### Google Groups
 
-The online chat used for communication can be found here: _need url once group created_
+The online forum used for communication can be found here: [EclairJS Google Group](https://groups.google.com/d/forum/eclairjs)
 
-### Direct Email??
+### Direct Email
 
-Email us directly at: <a href="mailto:blah@ibm.com">blah@ibm.com</a>
+Email us directly at: <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>
 
 ## Issue Tracking
 ### Improving EclairJS Node
