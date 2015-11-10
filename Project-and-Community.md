@@ -7,4 +7,4 @@ The **EclairJS** project seeks to better improve the experience developers and u
 
 ## Community
 
-Both of the **EclairJS** projects share a [mailing list](https://groups.google.com/d/forum/eclairjs).  If you are interested in joining the project please email <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>.
+Both of the **EclairJS** projects share a [mailing list](https://groups.google.com/d/forum/eclairjs).  If you are interested in joining the projects please email <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>.
