@@ -1,4 +1,4 @@
-Both projects for **EclairJS Node** will run in parallel since in order to develop the _Node_ API we also need to develop similar capabilities in the _Nashorn_ API, thus the roadmap below covers both components of EclairJS.
+Both projects for **EclairJS** will run in parallel since in order to develop the _Node_ API we also need to develop similar capabilities in the _Nashorn_ API, thus the roadmap below covers both components of EclairJS.
 
 ### November/December 2015
 
