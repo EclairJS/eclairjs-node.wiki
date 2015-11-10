@@ -1,4 +1,4 @@
-The **EclairJS** project seeks to better improve the experience developers and users have with Apache Spark. Serving as an API for NodeJS applications to tap into the power of Apache Spark, **EclairJS** is striving to provide a more well-defined standard for Apache Spark NodeJS application development.
+**EclairJS** seeks to better improve the experience developers and users have with Apache Spark. Serving as an API for NodeJS applications to tap into the power of Apache Spark, **EclairJS** is striving to provide a more well-defined standard for Apache Spark NodeJS application development.
 
 ## Issue Tracking
 
