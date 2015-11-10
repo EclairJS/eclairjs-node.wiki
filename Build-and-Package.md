@@ -9,6 +9,7 @@
  Follow instructions at https://github.com/jupyter-incubator/kernel_gateway
  * You only need to follow what is under the **Try It** section
  * Make sure to "sudo pip install" (instead of "pip install")
+ <br/><br/>
  ```bash
  jupyter kernelgateway
  ```
