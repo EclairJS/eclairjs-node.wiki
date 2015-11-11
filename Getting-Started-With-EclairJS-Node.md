@@ -1,7 +1,7 @@
 This short guide should serve to get you up and running with **EclairJS Node**.  To get started with **EclairJS Node** you can either:
 
 * use the [Dockerfile](Using-the-Docker-Container) that exists for this project or
-* [manually setup](Build-and-Package) your environment from scratch.
+* [manually setup](Build-and-Package) your environment from scratch
 
 ## Running the EclairJS Node example(s)
 
