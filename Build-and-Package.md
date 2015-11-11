@@ -1,6 +1,12 @@
-1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
+1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to clone Eclair Nashorn and build the Eclair Nashorn Jar.
 
-2. Modify kernel.json and copy to appropriate location by following the section on [Setting Up Kernel Configuration for EclairJS](https://github.com/EclairJS/eclairjs-nashorn/wikis/Running-EclairJS-Nashorn-With-Jupyter-Notebooks#kernel_json) _Q: DOES THIS NEED TO BE DONE IF THEY ARE JUST USING JUPYTER GATEWAY??_
+2. Modify kernel.json under Nashorn project:
+ * Go to the dir where you cloned eclairjs-nashorn into
+ * Edit kernel.json change &lt;absolute path to sparkkernel executable&gt; to be /Users/&lt;yourName&gt;/local/bin/sparkkernel
+   * Make sure you have the latest version of [Spark Kernel](https://github.com/ibm-et/spark-kernel)
+ * Edit kernel.json and change ECLAIR_JAR to point eclair-nashorn-0.1.jar location
+ * Copy kernel.json to ~/.ipython/kernels/eclair/kernel.json 
+   * Gateway 4.0.0 and higher uses ~/Library/Jupyter/kernels/eclair
 
 3. Setup and run the Jupyter Gateway:
  ```bash
