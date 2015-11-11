@@ -1,1 +1,0 @@
-_Diagrams of the 3 scenarios will go here_
