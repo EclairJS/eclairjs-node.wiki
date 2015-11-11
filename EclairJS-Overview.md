@@ -1,1 +1,2 @@
-_Arch Diagram Goes Here_
+![EclairJS Overview](https://github.com/EclairJS/eclairjs-node/overviewEclairJS.png).
+
