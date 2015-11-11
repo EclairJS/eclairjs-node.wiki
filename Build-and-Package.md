@@ -1,4 +1,4 @@
-1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn/README.md) in the Nashorn project README to build the Eclair Nashorn Jar.
+1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
 
 2. Modify kernel.json and copy to appropriate location by following the section on [Setting Up Kernel Configuration for EclairJS](https://github.com/EclairJS/eclairjs-nashorn/wikis/Running-EclairJS-Nashorn-With-Jupyter-Notebooks#kernel_json) _Q: DOES THIS NEED TO BE DONE IF THEY ARE JUST USING JUPYTER GATEWAY??_
 
