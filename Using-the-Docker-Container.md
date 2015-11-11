@@ -12,6 +12,7 @@ node examples/rddtop10.js ./dream.txt
 ```
 
 NOTE JACKIE: This text  maybe should be somewhere else, since you don't need docker to do it
+
 To run the rddtop10 against a the eclair test server 
 ```bash
 export JUPYTER_HOST=eclairjs.cloudet.xyz
