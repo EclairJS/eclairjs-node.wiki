@@ -1,7 +1,6 @@
 1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
 
-2. Modify kernel.json under Nashorn project:
- * Go to the dir where you cloned the eclairjs-nashorn project into
+2. Modify kernel.json under Nashorn project root (eclairjs-nashorn):
  * Edit kernel.json ```<absolute path to sparkkernel executable>``` to be ```/Users/<yourName>/local/bin/sparkkernel```
    * Make sure you have the latest version of [Spark Kernel](https://github.com/ibm-et/spark-kernel)
  * Copy ```target/eclairjs-nashorn-0.1.jar``` to  ```~/local/kernel/kernel-0.1.5-SNAPSHOT/lib/```
