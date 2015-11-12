@@ -1,6 +1,6 @@
 ## EclairJS Examples
 
-The following examples are using what is currently available under the **EclairJS** project.  Please consult the [Guide to Using the EclairJS Node API](Guide-to-using-the-JavaScript-Spark-API) for more information and frequent updates.
+The following examples are using what is currently available under the **EclairJS** project.  Please consult the [API Documentation](API-Documentation) for more information and frequent updates.
 
 ### Wordcount Example
 Although a more basic use of Spark, counting how many times certain words appear in a data source can be quite useful.
