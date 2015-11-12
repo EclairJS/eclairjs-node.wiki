@@ -4,7 +4,7 @@ TODO
 ## API Documentation
 
 **Prerequisites**
-* Under eclairjs -node root ```npm install git+https://github.com/jsdoc3/jsdoc.git```
+* Under eclairjs -node root: ```npm install git+https://github.com/jsdoc3/jsdoc.git```
 
 The documentation for JavaScript API's is generated from the source code using [JSDoc](http://usejsdoc.org/). To generate and update the published [API documentation](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/):
 
