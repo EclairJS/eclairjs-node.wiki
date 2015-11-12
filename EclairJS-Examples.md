@@ -85,5 +85,5 @@ JSON.stringify(rdd7.take(10))
 
 ### Streaming Example
 <a name="streaming"> </a>
-_Coming Soon!_
+Coming Soon!
 <br/>
