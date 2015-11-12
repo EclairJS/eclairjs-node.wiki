@@ -2,11 +2,11 @@
 
 2. Modify kernel.json under Nashorn project:
  * Go to the dir where you cloned the eclairjs-nashorn project into
- * Edit kernel.json change &lt;absolute path to sparkkernel executable&gt; to be /Users/&lt;yourName&gt;/local/bin/sparkkernel
+ * Edit kernel.json change ```{absolute_path_to_sparkkernel_executable}``` to be ```/Users/{your_name}/local/bin/sparkkernel```
    * Make sure you have the latest version of [Spark Kernel](https://github.com/ibm-et/spark-kernel)
- * Edit kernel.json and change ECLAIR_JAR to point eclair-nashorn-0.1.jar location
- * Copy kernel.json to ~/.ipython/kernels/eclair/kernel.json 
-   * Gateway 4.0.0 and higher uses ~/Library/Jupyter/kernels/eclair
+ * Edit kernel.json and change ```ECLAIR_JAR``` to point ```eclair-nashorn-0.1.jar``` location
+ * Copy kernel.json to ```~/.ipython/kernels/eclair/kernel.json``` 
+   * Gateway 4.0.0 and higher uses ```~/Library/Jupyter/kernels/eclair```
 
 3. Setup and run the Jupyter Gateway:
  ```bash
