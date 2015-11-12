@@ -1,4 +1,4 @@
-The docker container will provide you with the following:
+The docker container provides you with the following:
 * Spark Kernel
 * EclairJS Nashorn JAR
 * Jupyter Gateway
