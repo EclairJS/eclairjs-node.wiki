@@ -7,5 +7,6 @@ This wiki serves as a hub for documentation on JavasScript APIs available throug
 | About EclairJS Node | Community | Installation & Usage | Additional Documentation |
 | -------- | -------- | -------- | -------- |
 | [Getting Started](Getting-Started-With-EclairJS-Node) | [Project and Community](Project-and-Community)   | [Using the Docker Container](Using-the-Docker-Container) | [API Documentation](API-Documentation) |
-| [Roadmap](Roadmap)  |   | [Build and Package](Build-and-Package)   | [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)  |
+| [Roadmap](Roadmap)  |   | [Build and Package](Build-and-Package)   | [Development](Development)  |
+|  |   |   | [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)  |
 |  |   |   | [EclairJS Examples](EclairJS-Examples)   |
