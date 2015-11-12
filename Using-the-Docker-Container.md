@@ -1,8 +1,9 @@
 The docker container provides you with the following:
 * Spark Kernel
 * EclairJS Nashorn JAR
-* Jupyter Gateway
-* Notebook Server
+* Notebook Server/Jupyter Gateway
+
+![](https://github.com/EclairJS/eclairjs-node/blob/master/images/dockerEclairJS.png)
 
 **EclairJS** can be run in a docker container using Docker 1.8+. You can either download a [Docker image](https://hub.docker.com/r/cloudet/eclairjs/) from [DockerHub](https://hub.docker.com/) (the docker image on docker hub is cloudet/eclairjs) by running:
 ```bash
@@ -10,7 +11,7 @@ docker pull cloudet/eclairjs
 docker run -p 8888:8888 -i -t cloudet/eclairjs:latest ipython notebook --no-browser --NotebookApp.ip=0.0.0.0
 ```
 
-This will download the pre-built Docker image start the Notebook server.
+This will download the pre-built Docker image and start the Notebook server.
 
 To run the rddtop10 against a local docker image
 ```bash
