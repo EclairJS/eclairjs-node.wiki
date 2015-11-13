@@ -13,16 +13,18 @@ docker run -p 8888:8888 -i -t cloudet/eclairjs:latest ipython notebook --no-brow
 
 This will download the pre-built Docker image and start the Notebook server. _Please note that since this is a pre-built image it may not include everything that is in development on github._
 
-To run the rddtop10 against a local docker image
+To run the rddtop10 against a local docker image:
 ```bash
 export JUPYTER_HOST=??.??.??.?? (your docker ip)
 export JUPYTER_PORT=8888
 node examples/rddtop10.js ./dream.txt
 ```
 
-You can also access the Notebook GUI by pointing a browser to {docker ip}:8888.  Create a new notebook by selected ```New``` -> ```Spark 1.4.1 (JavaScript)```.
+You can also access the Notebook GUI by:
+* Pointing a browser to {docker ip}:8888
+* Create a new notebook by selected ```New``` -> ```Spark 1.4.1 (JavaScript)```
 
-In addition you can use **EclairJS Node** with the pre-built Docker image.
+In addition you can use **EclairJS Node** with the pre-built Docker image:
 ```bash
 git clone git@github.com:cfa/eclair-node.git
 cd eclair-node
