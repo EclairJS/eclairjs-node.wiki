@@ -6,7 +6,7 @@ TODO
 **Prerequisites**
 * Under eclairjs -node root: ```npm install git+https://github.com/jsdoc3/jsdoc.git```
 
-The documentation for JavaScript API's is generated from the source code using [JSDoc](http://usejsdoc.org/). To generate and update the published [API documentation](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/):
+The documentation for JavaScript API's is generated from the source code using [JSDoc](http://usejsdoc.org/). To generate and update the published [API documentation](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/SparkContext.html):
 
 1. Check out the ````git checkout master```` branch
 2. ````./node_modules/.bin/jsdoc -c ./jsdoc_conf.json````
