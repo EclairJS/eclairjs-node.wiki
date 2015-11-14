@@ -1,7 +1,7 @@
 ## Issue Tracking
 
 * [EclairJS Node Issues](https://github.com/EclairJS/eclairjs-node/issues) - used for tracking bugs and monitoring the progress of requested features specific to the Node project
-* [EclairJS Nahorn Issues](https://github.com/EclairJS/eclairjs-nashorn/issues) - used for tracking bugs and monitoring the progress of requested features specific to the Nashorn project
+* [EclairJS Nashorn Issues](https://github.com/EclairJS/eclairjs-nashorn/issues) - used for tracking bugs and monitoring the progress of requested features specific to the Nashorn project
 
 ## Community
 
