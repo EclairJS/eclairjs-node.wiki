@@ -4,9 +4,20 @@ This wiki serves as a hub for documentation on JavasScript APIs available throug
 
 ## Sectional Navigation
 
-| About EclairJS Node | Community | Installation & Usage | Additional Documentation |
-| -------- | -------- | -------- | -------- |
-| [Getting Started](Getting-Started-With-EclairJS-Node) | [Project and Community](Project-and-Community)   | [Using the Docker Container](Using-the-Docker-Container) | [API Documentation](API-Documentation) |
-| [Roadmap](Roadmap)  |   | [Build and Package](Build-and-Package)   | [Development](Development)  |
-| [In-Depth Look](In-Depth-Look ) |  |   | [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)  |
-|  |   |   | [EclairJS Examples](EclairJS-Examples)   |
+**About EclairJS Node**
+- [Getting Started](Getting-Started-With-EclairJS-Node)
+- [Roadmap](Roadmap)
+- [In-Depth Look](In-Depth-Look)
+
+**Installation & Usage**
+- [Using the Docker Container](Using-the-Docker-Container)
+- [Build and Package](Build-and-Package) 
+
+**Community**
+- [Project and Community](Project-and-Community)
+
+**Additional Documentation**
+- [API Documentation](API-Documentation)
+- [Development](Development)
+- [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)
+- [EclairJS Examples](EclairJS-Examples)
