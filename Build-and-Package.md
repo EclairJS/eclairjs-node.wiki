@@ -1,13 +1,22 @@
+**Prerequisites**
+
+- [Spark Kernel](https://github.com/ibm-et/spark-kernel)
+
+Instructions:
+
 1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
 
-2. Modify kernel.json under Nashorn project root (eclairjs-nashorn):
- * Edit kernel.json ```<absolute path to sparkkernel executable>``` to be ```/Users/<yourName>/local/bin/sparkkernel```
-   * Make sure you have the latest version of [Spark Kernel](https://github.com/ibm-et/spark-kernel)
- * Copy ```target/eclairjs-nashorn-0.1.jar``` to  ```~/local/kernel/kernel-0.1.5-SNAPSHOT/lib/```
- * Copy kernel.json to ```~/.ipython/kernels/eclair/kernel.json``` 
+2. Edit kernel.json under Nashorn project root (eclairjs-nashorn) and update:
+ ```bash
+ <path to spark-kernel distribution>/bin/spark-kernel]  
+ "SPARK_OPTS": --jars file:<path to nashorn jar>]
+ "SPARK_HOME": <path to spark 1.5.1 distribution>
+ ```
+
+3. Copy kernel.json to ```~/.ipython/kernels/eclair/kernel.json``` 
    * Gateway 4.0.0 and higher uses ```~/Library/Jupyter/kernels/eclair```
 
-3. Setup and run the Jupyter Gateway:
+4. Setup and run the Jupyter Gateway:
  ```bash
  git clone https://github.com/jupyter-incubator/kernel_gateway.git
  ```
@@ -19,14 +28,14 @@
  jupyter kernelgateway
  ```
 
-4. Run the following: 
+5. Run the following: 
  ```bash
  git clone git@github.com:cfa/eclair-node.git
  cd eclair-node
  npm install
  ```
 
-5. To test EclairJS Node is running use: 
+6. To test EclairJS Node is running use: 
  ```bash
  node --harmony examples/rddtop10.js
  ```
