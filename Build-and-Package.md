@@ -28,12 +28,16 @@ Instructions:
  jupyter kernelgateway
  ```
 
-5. Run the following: 
+5. Get EclairJS Node:<br/>
+ Either run the following to clone directly from github: 
  ```bash
  git clone git@github.com:cfa/eclair-node.git
  cd eclair-node
  npm install
  ```
+ **or**<br/>
+ Install the npm package from:<br/>
+ [https://www.npmjs.com/package/eclairjs](https://www.npmjs.com/package/eclairjs)
 
 6. To test EclairJS Node is running use: 
  ```bash
