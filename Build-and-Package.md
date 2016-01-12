@@ -1,6 +1,6 @@
 **Prerequisites**
 
-- [Spark Kernel](https://github.com/ibm-et/spark-kernel)
+- [Spark Kernel](https://github.com/apache/incubator-toree)
 
 Instructions:
 
