@@ -2,9 +2,15 @@
 
 - [Spark Kernel](https://github.com/apache/incubator-toree)
 
+ ```bash
+ make dist
+ sbt publishM2
+ ```
+
 Instructions:
 
 1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
+ - Note: Run ```mvn package -Pnotebook``` instead of just ```mvn package```
 
 2. Edit kernel.json under Nashorn project root (eclairjs-nashorn) and update:
  ```bash
