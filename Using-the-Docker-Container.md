@@ -1,6 +1,6 @@
 The docker container provides you with the following:
 * Notebook Server/Jupyter Gateway
-* Spark Kernel
+* Apache Toree
 * EclairJS Nashorn JAR
 
 ![](https://github.com/EclairJS/eclairjs-node/blob/master/images/dockerEclairJS.png)
