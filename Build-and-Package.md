@@ -1,6 +1,6 @@
 **Prerequisites**
 
-- [Spark Kernel](https://github.com/apache/incubator-toree)
+- [Apache Toree](https://github.com/apache/incubator-toree)
 
  ```bash
  make dist
@@ -14,7 +14,7 @@ Instructions:
 
 2. Edit kernel.json under Nashorn project root (eclairjs-nashorn) and update:
  ```bash
- <path to spark-kernel distribution>/bin/spark-kernel]  
+ <path to incubator-toree distribution>/bin/spark-kernel]
  "SPARK_OPTS": --jars file:<path to nashorn jar>]
  "SPARK_HOME": <path to spark 1.5.1 distribution>
  ```
