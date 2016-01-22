@@ -3,6 +3,7 @@
 - [Apache Toree](https://github.com/apache/incubator-toree)
 
  ```bash
+ export APACHE_SPARK_VERSION=1.6.0
  make dist
  sbt publishM2
  ```
