@@ -15,7 +15,7 @@ Instructions:
 
 2. Edit kernel.json under Nashorn project root (eclairjs-nashorn) and update:
  ```bash
- <path to incubator-toree distribution>/bin/spark-kernel]
+ <path to incubator-toree distribution>/bin/toree-kernel]
  "SPARK_OPTS": --jars file:<path to nashorn jar>]
  "SPARK_HOME": <path to spark 1.5.1 distribution>
  ```
