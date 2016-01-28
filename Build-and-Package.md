@@ -17,7 +17,7 @@ Instructions:
  ```bash
  <path to incubator-toree distribution>/bin/toree-kernel]
  "SPARK_OPTS": --jars file:<path to nashorn jar>]
- "SPARK_HOME": <path to spark 1.5.1 distribution>
+ "SPARK_HOME": <path to spark 1.6.10 distribution>
  ```
 
 3. Copy kernel.json to ```~/.ipython/kernels/eclair/kernel.json``` 
