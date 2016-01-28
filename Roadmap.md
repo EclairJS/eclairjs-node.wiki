@@ -6,6 +6,7 @@ EclairJS Node/Nashorn API, including error handling for:
 * Core
 * Streaming
 * SQL/DataFrame
+* Upgrade to Spark 1.6.0
 
 ### Milestone 2
 EclairJS Node/Nashorn API, including error handling for:
