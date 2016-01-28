@@ -22,7 +22,7 @@ node examples/rddtop10.js ./dream.txt
 
 You can also access the Notebook GUI by:
 * Pointing a browser to {docker ip}:8888
-* Create a new notebook by selected ```New``` -> ```Spark 1.6.0 (Javascript)```
+* Create a new notebook by selected ```New``` -> ```Spark 1.6.0 (EclairJS)```
 
 In addition you can use **EclairJS Node** with the pre-built Docker image:
 ```bash
