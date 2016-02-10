@@ -6,3 +6,7 @@
 ## Community
 
 Both of the **EclairJS** projects share a [mailing list](https://groups.google.com/d/forum/eclairjs).  If you are interested in joining the projects please email <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>.
+
+## Presentations
+
+* [Apache Spark Raleigh Meetup 02-09-16](https://github.com/EclairJS/eclairjs-node/blob/master/presentations/EclairJSMeetup_02_09.pdf)
