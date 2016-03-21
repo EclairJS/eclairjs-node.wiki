@@ -1,12 +1,18 @@
 Many of the examples provided in the documentation for Apache Spark have been replicated in EclairJS. The table on this page provides a catalog of these examples for easy navigation and cross-reference.
 
-| Library   | Example | EclairJS-Node | EclairJS-Nashorn | Apache Spark |
-| ---       | ---     | ---           | ---              | ---          |
+| Library   | EclairJS-Node | EclairJS-Nashorn | Apache Spark |
+| ---       | ---           | ---              | ---          |
 | Core      |
-
+|           |               |                  |              |
 | SQL       |
-
+|           |               |                  |              |
 | Streaming |
-
+|           |               | [direct_kafka_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/direct_kafka_word_count.js) | [JavaDirectKafkaWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaDirectKafkaWordCount.java) |
+|           |               | [kafka_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/kafka_word_count.js) | [JavaKafkaWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaKafkaWordCount.java) |
+|           |               | [network_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/network_word_count.js) |              |
+|           |               | [queue_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/queue_count.js) |              |
+|           |               | [recoverable_network_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/recoverable_network_word_count.js) |              |
+|           |               | [twitter_popular_tags] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/twitter_popular_tags.js) |              |
+|           |               |                  |              |
 | MLlib     |
-
+|           |               |                  |              |
