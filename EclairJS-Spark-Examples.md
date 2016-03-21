@@ -14,5 +14,7 @@ Many of the examples provided for Apache Spark have been replicated in EclairJS.
 |           |               | [queue_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/queue_count.js) | [JavaQueueStream] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaQueueStream.java) |
 |           |               | [recoverable_network_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/recoverable_network_word_count.js) | [JavaRecoverableNetworkWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaRecoverableNetworkWordCount.java) |
 |           |               | [twitter_popular_tags] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/twitter_popular_tags.js) |              |
-| MLlib     |
+| ml     |
+| | | [word2vec_example] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/ml/word2vec_example.js) | [JavaWord2VecExample] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/ml/JavaWord2VecExample.java) |
+| mllib     |
 | | | [] () | [] () |
