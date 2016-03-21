@@ -1,4 +1,4 @@
-Many of the examples provided for Apache Spark have been replicated in EclairJS. The table on this page provides a catalog of these examples for easy navigation and cross-reference.
+Many of the examples provided for Apache Spark have been replicated in EclairJS. The table below provides a catalog of these examples for easy navigation and cross-reference.
 
 | Library   | EclairJS-Node | EclairJS-Nashorn | Apache Spark |
 | ---       | ---           | ---              | ---          |
