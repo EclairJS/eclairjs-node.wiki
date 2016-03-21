@@ -3,9 +3,10 @@ Many of the examples provided for Apache Spark have been replicated in EclairJS.
 | Library   | EclairJS-Node | EclairJS-Nashorn | Apache Spark |
 | ---       | ---           | ---              | ---          |
 | Core      |
-|           |               |                  |              |
+| | | [] () | [] () |
 | SQL       |
-|           |               |                  |              |
+| | | [sparkjdbc] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/sql/sparkjdbc.js) | [] () |
+| | | [sparksql] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/sql/sparksql.js) | [JavaSparkSQL] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/sql/JavaSparkSQL.java) |
 | Streaming |
 |           |               | [direct_kafka_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/direct_kafka_word_count.js) | [JavaDirectKafkaWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaDirectKafkaWordCount.java) |
 |           |               | [kafka_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/kafka_word_count.js) | [JavaKafkaWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaKafkaWordCount.java) |
@@ -13,6 +14,5 @@ Many of the examples provided for Apache Spark have been replicated in EclairJS.
 |           |               | [queue_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/queue_count.js) | [JavaQueueStream] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaQueueStream.java) |
 |           |               | [recoverable_network_word_count] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/recoverable_network_word_count.js) | [JavaRecoverableNetworkWordCount] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/streaming/JavaRecoverableNetworkWordCount.java) |
 |           |               | [twitter_popular_tags] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/streaming/twitter_popular_tags.js) |              |
-|           |               |                  |              |
 | MLlib     |
-|           |               |                  |              |
+| | | [] () | [] () |
