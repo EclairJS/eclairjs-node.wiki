@@ -2,8 +2,6 @@ Many of the examples provided for Apache Spark have been replicated in EclairJS.
 
 | Library   | EclairJS-Node | EclairJS-Nashorn | Apache Spark |
 | ---       | ---           | ---              | ---          |
-| Core      |
-| | | [] () | [] () |
 | SQL       |
 | | | [sparkjdbc] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/sql/sparkjdbc.js) | [] () |
 | | | [sparksql] (https://github.com/EclairJS/eclairjs-nashorn/blob/master/examples/sql/sparksql.js) | [JavaSparkSQL] (https://github.com/apache/spark/blob/master/examples/src/main/java/org/apache/spark/examples/sql/JavaSparkSQL.java) |
