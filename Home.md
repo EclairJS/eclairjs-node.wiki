@@ -21,3 +21,4 @@ This wiki serves as a hub for documentation on JavasScript APIs available throug
 - [Development](Development)
 - [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)
 - [EclairJS Examples](EclairJS-Examples)
+- [EclairJS Spark Examples](EclairJS-Spark-Examples)
