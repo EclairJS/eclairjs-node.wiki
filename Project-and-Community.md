@@ -5,7 +5,7 @@
 
 ## Community
 
-Both of the **EclairJS** projects share a [mailing list](https://groups.google.com/d/forum/eclairjs).  If you are interested in joining the projects please email <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>.
+Both of the **EclairJS** projects share a [mailing list](https://groups.google.com/d/forum/eclairjs).  If you are interested in joining the projects please email <a href="mailto:eclairjs@googlegroups.com">eclairjs@googlegroups.com</a>.  If you are interested in any other aspects of the projects please email <a href="mailto:info@eclairjs.org">info@eclairjs.org</a>.
 
 ## Presentations
 
