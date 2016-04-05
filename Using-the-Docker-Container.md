@@ -19,7 +19,7 @@ To run the rddtop10 against a local docker image:
 ```bash
 export JUPYTER_HOST=??.??.??.?? (your docker ip)
 export JUPYTER_PORT=8888
-node examples/rddtop10.js
+node examples/rddtop10.js ./dream.txt
 ```
 
 If you wish run something which accesses data other than the eclairjs example data, you need pass the appropriate docker parameters to allow the docker container access to your data. 
