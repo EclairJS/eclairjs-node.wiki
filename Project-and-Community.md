@@ -10,3 +10,4 @@ Both of the **EclairJS** projects share a [mailing list](https://groups.google.c
 ## Presentations
 
 * [Apache Spark Raleigh Meetup 02-09-16](https://github.com/EclairJS/eclairjs-node/blob/master/presentations/EclairJSMeetup_02_09.pdf)
+* [Spark.tc Blog Post](http://www.spark.tc/introducing-eclairjs/)
