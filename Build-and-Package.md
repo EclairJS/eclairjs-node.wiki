@@ -34,6 +34,10 @@ Instructions:
  ```bash
  jupyter kernelgateway
  ```
+ _Note: If you get an error ```API request failed (404): null``` when running your node app shutdown the kernelgateway try this instead:_
+ ```bash
+ jupyter notebook --no-browser
+ ```
 
 5. Get EclairJS Node:<br/>
  Either run the following to clone directly from github: 
@@ -43,7 +47,7 @@ Instructions:
  npm install
  ```
  **or**<br/>
- Install the npm package from:<br/>
+ Install the npm package for your node application from:<br/>
  [https://www.npmjs.com/package/eclairjs](https://www.npmjs.com/package/eclairjs)
 
 6. To test EclairJS Node is running use: 
