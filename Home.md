@@ -13,9 +13,6 @@ This wiki serves as a hub for documentation on JavasScript APIs available throug
 - [Using the Docker Container](Using-the-Docker-Container)
 - [Build and Package](Build-and-Package) 
 
-**Community**
-- [Project and Community](Project-and-Community)
-
 **Additional Documentation**
 - [API Documentation](API-Documentation)
 - [Development](Development)
