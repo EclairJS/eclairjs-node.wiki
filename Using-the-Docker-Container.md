@@ -30,7 +30,7 @@ You can also access the Notebook GUI by:
 
 In addition you can use **EclairJS Node** with the pre-built Docker image:
 ```bash
-git clone git@github.com:cfa/eclair-node.git
+git clone git@github.com:EclairJS/eclairjs-node.git
 cd eclair-node
 npm install
 node --harmony examples/rddtop10.js
