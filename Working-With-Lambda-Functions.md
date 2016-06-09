@@ -4,7 +4,7 @@ Several Spark APIs take in lambda (also called anonymous) functions as arguments
 
 Lets say we want to filter out a specific word from an RDD and the specific word can't be hardcoded in the Lambda function.  In EclairJS, we have added an additional argument called `bindArgs` just for this case.  `bindArgs` is an array of values that will get appended to the arguments of the Lambda function:
 
-```
+```javascript
 var wordToFilterOut = 'foo;'
 
 var filteredRDD = rdd.filter(function(word, wordToFilterOut) {
@@ -20,7 +20,7 @@ As of version `0.4` of EclairJS, if a Lambda function needs to generate a Spark 
 
 For example, in `RDD.mapToPair`, to generate a `Pair` we need to create a `Tuple` like this:
 
-```
+```javascript
 var eclairjs = require('eclairjs');
 
 ...
