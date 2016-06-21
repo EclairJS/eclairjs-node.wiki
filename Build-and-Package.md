@@ -1,45 +1,35 @@
 **Prerequisites**
+- Java 8 update 70 or higher
 
-- [Apache Toree](https://github.com/apache/incubator-toree)
+**Instructions**
 
- ```bash
- export APACHE_SPARK_VERSION=1.6.0
- make dist
- sbt publishM2
- ```
+1. Download [Apache Spark](https://spark.apache.org/downloads.html) built with Hadoop 2.6 and extract it from the archive.
 
-Instructions:
+2. Install [Jupyter](http://jupyter.org) (`pip install jupyter` for example)
 
-1. Follow the instructions under [Build from Source](https://github.com/EclairJS/eclairjs-nashorn) in the Nashorn project README to build the Eclair Nashorn Jar.
- - Note: Run ```mvn package -Pnotebook``` instead of just ```mvn package```
+3. Install [Apache Toree](https://toree.incubator.apache.org) (`pip install toree===0.1.0.dev8` for example)
 
-2. Edit kernel.json under Nashorn project root (eclairjs-nashorn) and update:
- ```bash
- <path to incubator-toree distribution>/bin/toree-kernel]
- "SPARK_OPTS": --jars file:<path to nashorn jar>]
- "SPARK_HOME": <path to spark 1.6.10 distribution>
- ```
+4. Download the [EclairJS Nashorn](https://github.com/EclairJS/eclairjs-nashorn) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
 
-3. Copy kernel.json to ```~/.ipython/kernels/eclair/kernel.json``` 
-   * Gateway 4.0.0 and higher uses ```~/Library/Jupyter/kernels/eclair```
+5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs-node/master/kernel.json) and replace the following:
+  - `/usr/local/share/jupyter/kernels/apache_toree_scala/bin/run.sh` with the location of your installed Apache Toree (`/usr/local/lib/python2.7/site-packages/toree/bin/run.sh` for example on OSX)
+  - `"SPARK_HOME"` should point to the extracted Apache Spark directory (`spark-1.6.0-bin-hadoop2.6`)
+  - `/opt/nashorn/lib/eclairjs.jar` should point at the JAR file downloaded in step 4.
 
-4. Setup and run the Jupyter Gateway:
- ```bash
- git clone https://github.com/jupyter-incubator/kernel_gateway.git
- ```
- Follow instructions at https://github.com/jupyter-incubator/kernel_gateway
- * You only need to follow what is under the **Try It** section
- * Make sure to "sudo pip install" (instead of "pip install")
- <br/><br/>
+6. Figure out your Jupyter data directory by running:
+  ```bash
+  $ jupyter --data
+  /Users/youruser/Library/Jupyter
+  ```
+  
+  Copy `kernel.json` to `kernels/eclair/` in the directory you got above.
+
+7. Run the Jupyter Gateway:
  ```bash
  jupyter kernelgateway
  ```
- _Note: If you get an error ```API request failed (404): null``` when running your node app shutdown the kernelgateway try this instead:_
- ```bash
- jupyter notebook --no-browser
- ```
 
-5. Get EclairJS Node:<br/>
+8. Get EclairJS Node:<br/>
  Either run the following to clone directly from github: 
  ```bash
  git clone git@github.com:cfa/eclair-node.git
@@ -50,7 +40,7 @@ Instructions:
  Install the npm package for your node application from:<br/>
  [https://www.npmjs.com/package/eclairjs](https://www.npmjs.com/package/eclairjs)
 
-6. To test EclairJS Node is running use: 
+9. To test EclairJS Node is running use: 
  ```bash
  node --harmony examples/rddtop10.js
  ```
