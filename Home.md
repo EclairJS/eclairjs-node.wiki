@@ -13,9 +13,12 @@ This wiki serves as a hub for documentation on JavasScript APIs available throug
 - [Using the Docker Container](Using-the-Docker-Container)
 - [Build and Package](Build-and-Package) 
 
-**Additional Documentation**
-- [API Documentation](API-Documentation)
+**Development**
 - [Development](Development)
+- [API Documentation](API-Documentation)
+- [Debugging EclairJS Node](Debugging-EclairJS-Node)
+
+**Additional Documentation**
 - [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)
 - [EclairJS Examples](EclairJS-Examples)
 - [EclairJS Spark Examples](EclairJS-Spark-Examples)
