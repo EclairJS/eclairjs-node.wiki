@@ -1,3 +1,15 @@
+## Handling Errors
+To catch errors, be sure to use the [catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch) method whenever a Promise is returned by EclairJS Node.
+
+```node
+rdd.take(10).then(function(val) {
+  ...
+}).catch(function(err) {
+  console.log("Error:", err);
+});
+```
+
+## Verbose Logging
 As of EclairJS Node 0.6, you can enable verbose logging to help debug any issues.
 
 ```bash
