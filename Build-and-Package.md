@@ -36,31 +36,50 @@
 
 8. Test EclairJS Node
 
-  Get EclairJS Node:
+  To make sure everything is working, create a simple EclairJS Node example.
 
-  ```bash
-  git clone git@github.com:cfa/eclair-node.git
-  cd eclair-node
-  npm install
+  Create a file called `package.json`:
+
   ```
-  and run:
-  ```bash
-  node --harmony examples/rddtop10.js
+  {
+    "name": "eclairjs-test",
+    "version": "0.1.0",
+    "dependencies": {
+      "eclairjs": "*"
+    }
+  }
   ```
 
-  You should see console output, and in the gateway process also
+  And a file called `test.js`:
+
+  ```
+  var spark = require('eclairjs');
+
+  var sc = new spark.SparkContext("local[*]", "Simple Text");
+
+  var data = sc.parallelize([1,2,3,4,5,6,7,8,9,0]);
+
+  data.collect().then(function(val) {
+    console.log("Success:", val);
+
+    sc.stop().then(process.exit);
+  }).catch(function(err) {
+    console.log("Error:", err);
+    sc.stop().then(process.exit);
+  });
+  ```
+
+  Install the dependencies:
 
   ```bash
-  Starting WebSocket: ws://127.0.0.1:8888/api/kernels/0188e01a-de69-4c09-8588-158535782941
+  $ npm install
+  ````
+
+  Now we are ready to actually run the example:
+
+  ```bash
+  $ node --harmony test.js
+  Starting WebSocket: ws://127.0.0.1:8888/api/kernels/436e67e6-2605-4085-9c5d-ba43d828a038
   got kernel
-  Success: [ [ 35, 'of' ],
-  [ 30, 'the' ],
-  [ 21, 'and' ],
-  [ 19, 'be' ],
-  [ 19, 'to' ],
-  [ 16, 'a' ],
-  [ 15, 'will' ],
-  [ 13, 'freedom' ],
-  [ 13, 'from' ],
-  [ 12, 'i' ] ]
+  Success: [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 0 ]
   ```
