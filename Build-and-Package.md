@@ -5,7 +5,7 @@
 
 1. Download [Apache Spark](https://spark.apache.org/downloads.html) built with Hadoop 2.6 and extract it from the archive.
 
-2. Install [Jupyter](http://jupyter.org) (`pip install jupyter` for example)
+2. Install [Jupyter](http://jupyter.org) (`pip install jupyter` for example) and the Jupyter Kernel Gateway (`pip install jupyter-kernel-gateway`)
 
 3. Install [Apache Toree](https://toree.incubator.apache.org) (`pip install toree===0.1.0.dev8` for example)
   - Be sure to note down where Apache Toree was installed:
