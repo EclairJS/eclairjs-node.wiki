@@ -29,9 +29,9 @@
   
   Copy `kernel.json` to `kernels/eclair/` in the directory you got above.
 
-7. Run the Jupyter Gateway:
+7. Start Jupyter:
  ```bash
- jupyter kernelgateway
+ jupyter notebook --no-browser
  ```
 
 8. Test EclairJS Node
