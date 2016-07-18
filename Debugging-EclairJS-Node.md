@@ -55,3 +55,21 @@ scala.concurrent.forkjoin.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:1339)
 scala.concurrent.forkjoin.ForkJoinPool.runWorker(ForkJoinPool.java:1979)
 scala.concurrent.forkjoin.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:107) undefined
 ```
+
+Log messages coming from the Eclairjs server will appear like this:
+```
+16/07/18 10:29:19 WARN : Your hostname, XXXX-MacBook-Pro.local resolves to a loopback/non-reachable address: fe80:0:0:0:90ce:cbff:febd:b8da%awdl0, but we couldn't find any external IP address!
+```
+
+### Controlling Server Logging
+
+The level of information logged by the server can be controlled by exporting the **ECLAIRS_LOG** environment variable. The Eclairjs server using Apache Log4j to do logging, so the control of logging follows the Log4j mechanisms.
+
+The basic format of the ECLAIRS_LOG variable is  packageName@LogLevel:anotherPackageName@LogLevel
+ 
+For instance
+```
+export ECLAIRJS_LOG=org.eclairjs.nashorn@DEBUG:org.apache.spark@WARN
+```
+ will set the eclairjs logging level to DEBUG, and the spark logging level to WARN
+
