@@ -1,3 +1,5 @@
+In order for EclairJS Node to talk to Apache Spark, it needs a instance of Apache Toree running and Toree must be able to connect to your Spark master.
+
 **Prerequisites**
 - Java 8 update 70 or higher
 
