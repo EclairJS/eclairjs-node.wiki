@@ -35,3 +35,49 @@ cd eclair-node
 npm install
 node --harmony examples/rddtop10.js
 ```
+
+# Deploying on IBM Bluemix
+You can use the Docker image to deploy Spark/EclairJS to IBM Bluemix.
+
+First go to `Dashboard` and then choose `Start Containers`.  Click on `Add your own` and you will be asked to set a registry namespace.  If you haven't already, download the CLI tools as [explained here](https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html).
+
+Once setup (you will need to have Docker running locally), we login and authenticate via:
+
+```bash
+cf login
+```
+
+and
+
+```bash
+cf ic login
+```
+
+Now we can go ahead and deploy the EclairJS Docker image to your private Bluemix namespace.  Be sure to substitute your registry name into the following commands:
+
+```bash
+cf ic cpi eclairjs/minimal-gateway registry.ng.bluemix.net/<your_registry_name_here>/minimal_gateway
+cf ic run --name eclairjs  -p 8888:8888 -m 128 registry.ng.bluemix.net/<your_registry_name_here>/minimal_gateway
+```
+
+This will create a Docker container named `eclairjs`. It may take a while to complete, you can go to the Bluemix Dashboard and click on the `eclairjs` container to view its status.  Once it is in the running state you can go ahead and equest a public IP address:
+
+```bash
+cf ic ip request
+```
+
+This will result in a output of `The IP address "<your.ip.address>" was obtained.` and we bind that IP to our Docker image with:
+
+```bash
+cf ic ip bind <your.ip.address> eclairjs
+```
+
+Now we can run a EclairJS example:
+
+```bash
+EXPORT JUPYTER_HOST=<your.ip.address>
+git clone git@github.com:EclairJS/eclairjs-node.git
+cd eclair-node
+npm install
+node --harmony examples/rddtop10.js ./dream.txt
+```
