@@ -37,7 +37,7 @@ node --harmony examples/rddtop10.js
 ```
 
 # Deploying on IBM Bluemix
-You can use the Docker image to deploy Spark/EclairJS to IBM Bluemix.
+You can use the Docker image to deploy Spark/EclairJS to IBM Bluemix.  This will provide a single node version of Spark 1.6.1 with the necessary EclairJS addons.
 
 First go to `Dashboard` and then choose `Start Containers`.  Click on `Add your own` and you will be asked to set a registry namespace.  If you haven't already, download the CLI tools as [explained here](https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html).
 
