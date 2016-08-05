@@ -26,7 +26,9 @@ var eclairjs = require('eclairjs');
 ...
 
 var pairRDD = rdd.mapToPair(function(word, Tuple) {
-  return new Tuple(word.toLowerCase(), 1);
-}, [eclairjs.Tuple]); 
+  return new Tuple2(word.toLowerCase(), 1);
+}, [eclairjs.Tuple2]); 
 ```
+
+This is done for performance reasons.
 
