@@ -75,8 +75,8 @@ cf ic ip bind <your.ip.address> eclairjs
 Now we can run a EclairJS example:
 
 ```bash
-EXPORT JUPYTER_HOST=<your.ip.address>
-git clone git@github.com:EclairJS/eclairjs-node.git
+export JUPYTER_HOST=<your.ip.address>
+git clone https://github.com/EclairJS/eclairjs-node.git
 cd eclair-node
 npm install
 node --harmony examples/rddtop10.js ./dream.txt
