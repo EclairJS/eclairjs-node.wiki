@@ -1,4 +1,4 @@
-EclairJS Node provides the [Apache Spark API](https://spark.apache.org/documentation.html) with some minor differences.  As its a work in progress, please check our [API docs](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/module-eclairjs.SparkContext.html) to see what APIs are implemented.
+EclairJS Node provides the [Apache Spark API](https://spark.apache.org/documentation.html) with some minor differences.  Its a work in progress so please check our [API docs](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/module-eclairjs.SparkContext.html) to see which APIs are currently implemented.
 
 Lets look at the following example of a simple Apache Spark program where we parallelize an array of numbers and then collect them.
 
