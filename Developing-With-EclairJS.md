@@ -21,7 +21,23 @@ rdd.collect().then(function(results) {
 The `eclairjs` object provides the Apache Spark API (such as SparkContext).
 
 ## Method Calls
-Methods that return single Spark objects (like `parallelize`) will immediately return their result.  If it returns an array of Spark objects (such as `RDD.randomSplit`) or if it returns a native JavaScript object (like `collect`) will return a Promise.  This is done because these calls can take a while to return a result and Node.js does not like having its execution blocked.
+Methods that return single Spark objects will immediately return their result.  For `parallelize`  the RDD object is returned directly.
+
+```
+var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
+```
+
+If it returns an array of Spark objects (such as `RDD.randomSplit`) or if it returns a native JavaScript object (like `collect`) will return a `Promise`.  
+
+```
+rdd.collect().then(function(results) {
+   ...
+}).catch(function(err) {
+   ...
+});
+```
+
+This is done because these calls can take a while to return a result and Node.js does not like having its execution blocked.
 
 ## Stopping the SparkContext
 It is important to stop the `SparkContext` when your application is done as the actual Apache Spark program is running remotely and EclairJS will not stop the `SparkContext` if your Node application exits.  The same applies to the `StreamingContext`.
