@@ -26,7 +26,8 @@ Methods that return single Spark objects (like `parallelize`) will immediately r
 ## Stopping the SparkContext
 It is important to stop the `SparkContext` when your application is done as the actual Apache Spark program is running remotely and EclairJS will not stop the `SparkContext` if your Node application exits.  The same applies to the `StreamingContext`.
  
-
 ## Lambda Functions
 We have a [separate page about Lambda functions](Working-With-Lambda-Functions). 
 
+## Error Handling and Debugging
+We have a [separate page devoted to debugging](Debugging-EclairJS-Node)
