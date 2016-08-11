@@ -23,13 +23,13 @@ The `eclairjs` object provides the Apache Spark API (such as SparkContext).
 ## Method Calls
 Methods that return single Spark objects will immediately return their result.  For `parallelize`  the RDD object is returned directly.
 
-```
+```node
 var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
 ```
 
 If it returns an array of Spark objects (such as `RDD.randomSplit`) or if it returns a native JavaScript object (like `collect`) will return a `Promise`.  
 
-```
+```node
 rdd.collect().then(function(results) {
    ...
 }).catch(function(err) {
