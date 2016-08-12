@@ -40,7 +40,39 @@ rdd.collect().then(function(results) {
 This is done because these calls can take a while to return a result and Node.js does not like having its execution blocked.
 
 ## Stopping the SparkContext
-It is important to stop the `SparkContext` when your application is done as the actual Apache Spark program is running remotely and EclairJS will not stop the `SparkContext` if your Node application exits.  The same applies to the `StreamingContext`.
+It is important to stop the `SparkContext` when your application is done. The same applies to `StreamingContext`.
+
+```node
+rdd7.take(10).then(function(val) {
+  ...
+  sc.stop();
+
+}).catch(function(err) {
+  ...
+  sc.stop();
+});
+```
+
+This is because the actual Apache Spark program is running remotely and you always want to clean up after yourself.  Also, EclairJS will not stop the `SparkContext` if your Node application exits, so consider handling that, especially if you have a long running Apache Spark program using Streaming.
+
+```node
+function exit() {
+  process.exit(0);
+}
+
+function stop(e) {
+  if (e) {
+    console.log('Error:', e);
+  }
+
+  if (sc) {
+    sc.stop().then(exit).catch(exit);
+  }
+}
+
+process.on('SIGTERM', stop);
+process.on('SIGINT', stop);
+```
  
 ## Lambda Functions
 We have a [separate page about Lambda functions](Working-With-Lambda-Functions). 
