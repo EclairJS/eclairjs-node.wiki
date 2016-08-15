@@ -41,7 +41,7 @@ You can use the Docker image to deploy Spark/EclairJS to IBM Bluemix.  This will
 
 First go to `Dashboard` and then choose `Start Containers`.  Click on `Add your own` and you will be asked to set a registry namespace.  If you haven't already, download the CLI tools as [explained here](https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html).
 
-Once setup (you will need to have Docker running locally), we login and authenticate via:
+Once setup we login and authenticate via:
 
 ```bash
 cf login
