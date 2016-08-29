@@ -85,3 +85,9 @@ In order for EclairJS Node to talk to Apache Spark, it needs a instance of Apach
   got kernel
   Success: [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 0 ]
   ```
+ To run test suite:
+
+  ```bash
+  $ npm run integration-test
+  ```
+
