@@ -5,7 +5,9 @@ Lets look at the following example of a simple Apache Spark program where we par
 ```node
 var eclairjs = require('eclairjs');
 
-var sc = new eclairjs.SparkContext("local[*]", "Simple Spark Program");
+var spark = new eclairjs();
+
+var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
 
 var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
 
@@ -19,6 +21,24 @@ rdd.collect().then(function(results) {
 ```
 
 The `eclairjs` object provides the Apache Spark API (such as SparkContext).
+
+## Creating a new Spark Context
+In version `0.7` EclairJS now allows multiple Spark jobs to be run concurrently, which required a change in the API.  Before you could just require the EclairJS module with:
+
+```node
+var eclairjs = require('eclairjs');
+
+var sc = new eclairjs.SparkContext("local[*]", "Simple Spark Program");
+```
+And in `0.7` you now have to create a new instance of EclairJS from the required module:
+
+```node
+var eclairjs = require('eclairjs');
+
+var spark = new eclairjs();
+
+var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
+```
 
 ## Method Calls
 Methods that return single Spark objects will immediately return their result.  For `parallelize`  the RDD object is returned directly.
